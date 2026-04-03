@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "507587821356",
+    "project_id": "flutterfire-ad026",
+    "storage_bucket": "flutterfire-ad026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:507587821356:android:3b000538ac8b2b24e37689",
+        "android_client_info": {
+          "package_name": "com.example.first"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBAy2KASproX_BocCX8KwLBXF2dkSZyzjs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
